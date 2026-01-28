@@ -1,0 +1,42 @@
+[
+  {
+    "company": "NYC ROYAL CARRIAGE",
+    "email": "",
+    "rating": 0.0,
+    "reviews": 0,
+    "website": "https://nycroyalcarriage.com/",
+    "phone": ""
+  },
+  {
+    "company": "New York Pass®",
+    "email": "contact@gocity.com",
+    "rating": 4.1,
+    "reviews": 0,
+    "website": "https://newyorkpass.com/en-us?utm_medium=organic&utm_source=GoogleMyBusiness&utm_campaign=nyp",
+    "phone": ""
+  },
+  {
+    "company": "America's Favorite Travel Agency",
+    "email": "",
+    "rating": 4.8,
+    "reviews": 0,
+    "website": "",
+    "phone": ""
+  },
+  {
+    "company": "CIRE Travel",
+    "email": "ehrubant@ciretravel.com",
+    "rating": 5.0,
+    "reviews": 0,
+    "website": "https://ciretravel.com/",
+    "phone": ""
+  },
+  {
+    "company": "Unforgettable Travel Company",
+    "email": "",
+    "rating": 5.0,
+    "reviews": 0,
+    "website": "https://unforgettabletravel.com/",
+    "phone": ""
+  }
+]
